@@ -1,0 +1,60 @@
+/* *{
+    background-color: gray;
+} */
+
+#rootdiv {
+    background-color: cadetblue;
+    display: flex;
+    justify-content: space-between;
+}
+
+#imgdiv {
+    margin: 100px;
+    width: 50%;
+    height: 300px;
+    display: inline-block;
+    background-color: yellow;
+    font-size: 16px;
+    padding-top:100px ;
+}
+#paradiv {
+    width: 50%;
+    height: 300px;
+    display: inline-block;
+    background-color: red;
+    padding: 10px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+img{
+    height: 200px;
+    width: 200px;
+}
+
+#para {
+    font-weight:900;
+    font-size: large;
+    font-style: italic;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    word-spacing:0.2cm; 
+    letter-spacing: 0.1em;
+    line-height: 20px;    
+}
+
+.nav ul{
+    /* display: flex;
+    justify-content: space-around; */
+    
+}
+.nav ul li{
+    padding-left: 100px;
+    display: inline;
+    text-decoration: none;
+}
+.fprop{
+    height: 200px;
+    width: 100%;
+    background-color: blue;
+}
+
+
