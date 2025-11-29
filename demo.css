@@ -1,9 +1,7 @@
-/* *{
-    background-color: gray;
-} */
+
 
 #rootdiv {
-    background-color: cadetblue;
+    background-color:yellow;
     display: flex;
     justify-content: space-between;
 }
